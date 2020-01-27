@@ -16,7 +16,7 @@ Bonus: hovering over a bubble will show the predicted race and gender identity o
 ## Wireframes
 The bubbles will dynamically move from one category to the next, and the timeline playback controls will determine how fast they move. 
 
-![](https://docs.google.com/drawings/d/sNqK9vaDFTNRSQHLNoKtUdA/image?parent=e/2PACX-1vRiU5O-qIueltRWyUlmcilFteaCfrSexAfkhIsJ6lZLba5eGnfPdVVb2R9c9NbcDQ0a0I3Uey1Y3zbV&rev=1&h=441&w=624&ac=1)
+![Wireframe](https://docs.google.com/drawings/d/sNqK9vaDFTNRSQHLNoKtUdA/image?parent=e/2PACX-1vRiU5O-qIueltRWyUlmcilFteaCfrSexAfkhIsJ6lZLba5eGnfPdVVb2R9c9NbcDQ0a0I3Uey1Y3zbV&rev=1&h=441&w=624&ac=1)
 
 
 ## Architecture and Technologies
