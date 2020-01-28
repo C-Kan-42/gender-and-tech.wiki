@@ -29,15 +29,14 @@ The project will be implemented with the following technologies:
 
 ## Implementation Timeline
 	
-Day 1: Setup Github repo and access the necessary APIs and set up the data/backend structure
+* Day 1: Setup Github repo and access the necessary APIs and set up the data/backend structure
 
-Day 2: Finish making dataset, and begin learning D3 and how to create moving bubble chart. Goal: Get bubbles to appear. 
+* Day 2: Finish making dataset, and begin learning D3 and how to create moving bubble chart. Goal: Get bubbles to appear. 
 
-Day 3: Complete sorting logic and get bubbles to move to appropriate categories.
+* Day 3: Complete sorting logic and get bubbles to move to appropriate categories.
 
-Day 4: Do styling of page and construct salary bins and sorting. If time left, add hover function for bubbles
+* Day 4: Do styling of page and construct salary bins and sorting. If time left, add hover function for bubbles
 
 ## Bonus Features 
 * Add hover functionality for buttons, showing race, socioeconomic data, and gender identity for that percentage of population
 * Add filters for race, gender identity, immigration status, mothers, etc
-*  
